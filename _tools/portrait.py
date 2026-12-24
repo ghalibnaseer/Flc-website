@@ -14,6 +14,9 @@ short to fill the circle at that size, the figure is enlarged (cropped closer) i
 fading the jacket into the background. For a tight passport-style crop, --top 150 or 160
 places the head a little lower, which needs less enlargement.
 
+A photo that is already cut out (a PNG with a transparent background) is used as it is:
+its own transparency is the outline, and the background is a plain gold tint.
+
 Needs: pip install "rembg[cpu]" opencv-python pillow numpy
 (rembg downloads the u2net_human_seg model on first use.)
 """
@@ -70,9 +73,16 @@ def head_metrics(mask, face):
 
 
 def make(photo, out, head=235, top_px=120):
-    img = Image.open(photo).convert('RGB')
+    src = Image.open(photo)
+    alpha = np.array(src.convert('RGBA'))[..., 3]
+    if (alpha < 128).mean() > 0.05:      # already cut out
+        flat = Image.new('RGBA', src.size, (200, 200, 200, 255))
+        img = Image.alpha_composite(flat, src.convert('RGBA')).convert('RGB')
+        mask = alpha.astype(np.float32) / 255
+    else:
+        img = src.convert('RGB')
+        mask = cut_mask(img)
     sw, sh = img.size
-    mask = cut_mask(img)
     face = face_box(img)
     head_w, head_top, face_cx = head_metrics(mask, face)
 

@@ -427,6 +427,10 @@ associates = "\n".join([
            "Thirteen years of legal practice, with litigation before the District Courts and the High Court.", photo="img/team/shafqat-raza-thaheem"),
     person("Senior Associate, Civil Litigation", "Shoaib Ashraf", "Advocate High Court",
            "More than ten years of legal experience.", photo="img/team/shoaib-ashraf"),
+    # Added on the partner's instructions, 25 Dec 2026. Remove or update the candidature line after the election.
+    person("Advocate High Court", "Chaudhary Zafrullah Warraich", "",
+           "Candidate for General Secretary, High Court Bar Association Multan, 2027\u20132028.",
+           photo="img/team/chaudhary-zafrullah-warraich"),
     person("Senior Associate, Tax and Corporate Compliance", "Naveed Sikander Bhatti", "Advocate High Court",
            "Leads the firm\u2019s tax and corporate compliance work.", photo="img/team/naveed-sikander-bhatti"),
     # Added on the partner's instructions, 17 Nov 2026, in this order.
@@ -443,7 +447,7 @@ associates = "\n".join([
 ])
 profiled = {"Naseer Ahmad Thaheem", "Mehr Zamir Hussain Sandhal", "Malik Shafqat Raza Thaheem",
             "Chaudhry Muhammad Shoaib Ashraf Arain", "Naveed Sikander Bhatti",
-            "Sadaqat Ali Wahniwal", "Usama Noor Dehar", "Arslan Sumra", "Mehr Mujahid Ali Sial"}   # now profiled above
+            "Chaudhry Muhammad Zafarullah Waraich", "Sadaqat Ali Wahniwal", "Usama Noor Dehar", "Arslan Sumra", "Mehr Mujahid Ali Sial"}   # now profiled above
 asc = [e for u, e, d, n in NAMES if d == ASC and e not in profiled]
 ahc = [e for u, e, d, n in NAMES if d == AHC and e not in profiled]
 adv = [e for u, e, d, n in NAMES if d == ADV and e not in profiled]
