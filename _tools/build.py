@@ -206,7 +206,7 @@ ORG_JSONLD = """<script type="application/ld+json">
       "employee": [
         { "@type": "Person", "name": "Naseer Ahmad Thaheem", "jobTitle": "Managing Partner" },
         { "@type": "Person", "name": "Mehr Zamir Hussain Sandhal", "jobTitle": "Senior Partner" },
-        { "@type": "Person", "name": "Ghalib Naseer", "jobTitle": "Partner", "url": "https://flcassociates.com/ghalib-naseer", "sameAs": ["https://ghalibnaseer.github.io/", "https://www.wikidata.org/wiki/Q141632011", "https://orcid.org/0009-0005-2123-7191"] }
+        { "@type": "Person", "name": "Ghalib Naseer", "jobTitle": "Associate", "url": "https://flcassociates.com/ghalib-naseer", "sameAs": ["https://ghalibnaseer.github.io/", "https://www.wikidata.org/wiki/Q141632011", "https://orcid.org/0009-0005-2123-7191"] }
       ]
     }
   ]
@@ -222,7 +222,6 @@ def leader(role, name, slug):
 leaders = "\n".join([
     leader("Managing Partner", "Naseer Ahmad Thaheem", "naseer-ahmad-thaheem"),
     leader("Senior Partner", "Mehr Zamir Hussain Sandhal", "mehr-zamir-hussain-sandhal"),
-    leader("Partner", "Ghalib Naseer", "ghalib-naseer"),
 ])
 
 home = f"""<section class="firm-hero" aria-label="Introduction">
@@ -414,9 +413,6 @@ if SHOW_FORMER_OFFICES:
 partners = "\n".join([
     person("Managing Partner", "Naseer Ahmad Thaheem", "Advocate Supreme Court of Pakistan", nat_bio, photo="img/team/naseer-ahmad-thaheem"),
     person("Senior Partner", "Mehr Zamir Hussain Sandhal", "Advocate Supreme Court of Pakistan", mzs_bio, photo="img/team/mehr-zamir-hussain-sandhal"),
-    person("Partner", "Ghalib Naseer", "Advocate",
-           "LLB (Hons), University of London. Practises in criminal, family and corporate matters.",
-           photo="img/team/ghalib-naseer", more="ghalib-naseer.html"),
 ])
 regional = "\n".join([
     person("Managing Partner, HS Legal LLP", "Hamza Saifullah", "Advocate", photo="img/team/hamza-saifullah"),
@@ -435,6 +431,11 @@ associates = "\n".join([
            "Leads the firm\u2019s tax and corporate compliance work.", photo="img/team/naveed-sikander-bhatti"),
     # Added on the partner's instructions, 17 Nov 2026, in this order.
     person("Associate", "Sadaqat Ali Vehniwal", "Advocate High Court", photo="img/team/sadaqat-ali-vehniwal"),
+    # Moved here from Partners on his instructions, 25 Dec 2026: sixth card, directly below
+    # Chaudhary Zafrullah Warraich in the three-column grid.
+    person("Associate", "Ghalib Naseer", "Lawyer",
+           "LLB (Hons), University of London. Practises in criminal, family and corporate matters.",
+           photo="img/team/ghalib-naseer", more="ghalib-naseer.html"),
     person("Associate", "Ghulam Murtaza Khokhar", "Advocate",
            "LLB (Hons), University of London. Three years of experience.",
            photo="img/team/ghulam-murtaza-khokhar"),
@@ -636,7 +637,7 @@ database = f"""<section class="page-head db-head" aria-labelledby="dbh">
       <p>The Case Law Database is a research aid compiled by FLC &amp; Associates LLP. It collects the firm\u2019s notes on reported judgments, arranged by subject, provision and court, so that the firm\u2019s advocates can find relevant authority quickly. The summaries are the firm\u2019s own notes and are not the text of the judgments. The database is not legal advice. Before relying on any authority, read the full judgment in the official report and confirm that it remains good law.</p>
       <p>The database, its arrangement and its summaries are the intellectual property of FLC &amp; Associates LLP. No part of it may be reproduced or republished without the firm\u2019s written permission.</p>
       <p>Access is limited to members of the firm. A member who needs access should email <a href="mailto:{EMAIL}?subject=Case%20Law%20Database%20access%20request">{EMAIL}</a>. Login details must not be passed on outside the firm.</p>
-      <p class="signoff">Regards,<br><span class="signoff-name">Ghalib Naseer Thaheem</span><br>Partner, FLC &amp; Associates LLP.</p>
+      <p class="signoff">Regards,<br><span class="signoff-name">Ghalib Naseer Thaheem</span><br>Associate, FLC &amp; Associates LLP.</p>
       <div class="db-login">
         <a class="btn btn-solid" href="{MEMBERS_URL}" target="_blank" rel="nofollow noopener">Log In to the Database</a>
         <p class="note-small">You will be asked for the username and password provided by the firm. The database opens in a new tab.</p>
@@ -784,7 +785,7 @@ profile_hero = """<p class="crumb wrap"><a href="team.html">Team</a> / Ghalib Na
       <div class="firm">
         <img src="img/emblem-480.png" width="480" height="410" alt="">
         <div>
-          <p class="firm-role">Partner, FLC &amp; Associates LLP</p>
+          <p class="firm-role">Associate, FLC &amp; Associates LLP</p>
           <p class="firm-place">Multan, Lahore and Rawalpindi</p>
         </div>
       </div>
@@ -824,7 +825,7 @@ profiles_dl = """<section class="section" id="elsewhere" aria-labelledby="else-h
 """
 body = profile_hero + "\n".join(blocks) + "\n" + profiles_dl
 page("ghalib-naseer.html", "Ghalib Naseer",
-     "Ghalib Naseer, Partner at FLC &amp; Associates LLP: profile, career, advocacy, publications and commentary.",
+     "Ghalib Naseer, Associate at FLC &amp; Associates LLP: profile, career, advocacy, publications and commentary.",
      body)
 
 # ---------------------------------------------------------------- robots, sitemap, 404, CNAME
