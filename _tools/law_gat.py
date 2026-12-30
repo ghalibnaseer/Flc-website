@@ -131,7 +131,7 @@ def build(out, page):
     <h2 id="a-h">Prepared by</h2>
     <div>
       <ul class="gat-makers">
-        <li><picture><source srcset="img/team/saif-ur-rehman.webp" type="image/webp"><img src="img/team/saif-ur-rehman.png" width="600" height="626" alt="Portrait of Saif ur Rehman" loading="lazy"></picture><div><strong>Saif ur Rehman</strong><span>Advocate, District and Sessions Court, Islamabad</span></div></li>
+        <li><picture><source srcset="img/team/saif-ur-rehman.webp" type="image/webp"><img src="img/team/saif-ur-rehman.png" width="600" height="626" alt="Portrait of Saif Ur Rehman" loading="lazy"></picture><div><strong>Mr. Saif Ur Rehman</strong><span>Advocate, District and Sessions Court, Islamabad</span><span>Associate at AMICUS Advocates &amp; <b class="nb">Attorneys-at-Law</b></span></div></li>
         <li><picture><source srcset="img/team/ghalib-naseer.webp" type="image/webp"><img src="img/team/ghalib-naseer.png" width="600" height="626" alt="Portrait of Ghalib Naseer" loading="lazy"></picture><div><strong>Ghalib Naseer</strong><span>Associate, FLC &amp; Associates LLP</span></div></li>
       </ul>
       <div class="prose">
