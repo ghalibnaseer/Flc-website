@@ -73,6 +73,8 @@ def topbar(current):
         links.append(f'      <a href="{href}"{cur}>{label}</a>')
     cur = ' aria-current="page"' if current == "case-law-database.html" else ""
     links.append(f'      <a class="members" href="case-law-database.html"{cur}>Case Law Database</a>')
+    cur = ' aria-current="page"' if current in ("law-gat.html", "law-gat-quiz.html") else ""
+    links.append(f'      <a href="law-gat.html"{cur}>Law GAT</a>')
     nav = "\n".join(links)
     return f"""<body>
 <a class="skip" href="#main">Skip to content</a>
@@ -138,6 +140,7 @@ def footer():
       <a href="practice.html">Practice</a>
       <a href="team.html">Team</a>
       <a href="contact.html">Contact</a>
+      <a href="law-gat.html">Law GAT Resources</a>
     </nav>
   </div>
   <div class="foot-base">
@@ -165,7 +168,7 @@ def page(path, title, description, body, extra_head="", scripts="", with_contact
         html += contact_band()
     html += footer() + scripts + "</body>\n</html>\n"
     # Clean addresses: GitHub Pages serves /team for team.html, so link without the extension.
-    html = re.sub(r'href="(practice|team|ghalib-naseer|contact|legal-notice|privacy|case-law-database)\.html', r'href="\1', html)
+    html = re.sub(r'href="(practice|team|ghalib-naseer|contact|legal-notice|privacy|case-law-database|law-gat-quiz|law-gat)\.html', r'href="\1', html)
     html = html.replace('href="index.html"', 'href="./"').replace('href="index.html#', 'href="./#')
     (OUT / path).write_text(html, encoding="utf-8")
 
@@ -666,6 +669,7 @@ privacy = f"""<section class="page-head" aria-labelledby="prh">
       <h3>What we collect</h3>
       <p>If you use the enquiry form, we receive the name, email address, telephone number (if given), area of law and message that you enter. If you email us, we receive your email and its contents.</p>
       <p>This website does not use cookies, advertising or visitor tracking. The company that hosts the website may record technical information such as IP addresses in its server logs for security purposes.</p>
+      <p>The Law GAT quizzes save your progress in your own browser so that you can continue later. This stays on your device and is not sent to us. You can remove it by clearing the site data in your browser.</p>
       <h3>How we use it</h3>
       <ul>
         <li>to reply to your enquiry and to consider whether the firm can act for you;</li>
@@ -679,7 +683,7 @@ privacy = f"""<section class="page-head" aria-labelledby="prh">
       <p>If the firm does not act for you, your enquiry is deleted one week after it is received. If the firm does act for you, it becomes part of the client file and is kept with the firm\u2019s records of the matter.</p>
       <h3>Your choices</h3>
       <p>You may ask to see the details we hold about you, or ask us to correct or delete them, by writing to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
-      <p class="note-small">Last updated <time datetime="{UPDATED_ISO}">{UPDATED}</time>.</p>
+      <p class="note-small">Last updated <time datetime="2026-12-30">30 December 2026</time>.</p>
     </div>
   </div>
 </section>
@@ -828,6 +832,11 @@ page("ghalib-naseer.html", "Ghalib Naseer",
      "Ghalib Naseer, Associate at FLC &amp; Associates LLP: profile, career, advocacy, publications and commentary.",
      body)
 
+# ---------------------------------------------------------------- Law GAT Preparation Resources
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import law_gat
+law_gat.build(OUT, page)
+
 # ---------------------------------------------------------------- robots, sitemap, 404, CNAME
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 # Each page's lastmod is the date its content last changed. The build keeps a fingerprint of every
@@ -835,7 +844,7 @@ page("ghalib-naseer.html", "Ghalib Naseer",
 # (Pakistan time). A page with no record yet takes the date of its last commit.
 import json, subprocess
 from datetime import datetime, timedelta, timezone
-urls = ["", "practice", "team", "ghalib-naseer", "contact", "legal-notice", "privacy"]
+urls = ["", "practice", "team", "ghalib-naseer", "contact", "law-gat", "legal-notice", "privacy"]
 dates_file = OUT / "_tools" / "sitemap-dates.json"
 try:
     known = json.loads(dates_file.read_text())
