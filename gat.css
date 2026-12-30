@@ -41,7 +41,9 @@
 .gat-form .form-status { margin-top: 0.75rem; font-family: var(--ui); font-size: 0.9375rem; color: #8A3218; }
 
 .gat-makers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; border-top: 1px solid var(--ink); margin-bottom: 2rem; }
-.gat-makers li { padding-block: 1.25rem; border-bottom: 1px solid var(--rule); }
+.gat-makers li { display: flex; align-items: center; gap: 1.5rem; padding-block: 1.25rem 1.5rem; border-bottom: 1px solid var(--rule); }
+.gat-makers picture { flex: 0 0 9.5rem; }
+.gat-makers img { display: block; width: 100%; height: auto; margin-top: -8%; }
 .gat-makers strong { display: block; font-family: var(--display); font-weight: 400; font-size: 1.6rem; line-height: 1.2; }
 .gat-makers span { display: block; margin-top: 0.35rem; color: var(--muted); font-size: 1rem; line-height: 1.5; }
 
@@ -112,6 +114,8 @@
   .gat-bar a:nth-child(4n+2), .gat-bar a:nth-child(4n+3) { background: var(--gold); color: #fff; }
   .gat-bar span { font-size: 0.875rem; }
   .gat-makers { grid-template-columns: minmax(0, 1fr); }
+  .gat-makers li { gap: 1.1rem; }
+  .gat-makers picture { flex-basis: 7rem; }
   .gq { padding-block: 0.75rem 3rem; }
   .gq-opt { padding: 0.7rem 0.9rem; gap: 0.75rem; }
   .gq-act .btn { flex: 1 1 40%; text-align: center; }

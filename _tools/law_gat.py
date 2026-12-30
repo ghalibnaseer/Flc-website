@@ -131,10 +131,11 @@ def build(out, page):
     <h2 id="a-h">Prepared by</h2>
     <div>
       <ul class="gat-makers">
-        <li><strong>Saif ur Rehman</strong><span>Advocate, District and Sessions Court, Islamabad</span></li>
-        <li><strong>Ghalib Naseer</strong><span>Associate, FLC &amp; Associates LLP</span></li>
+        <li><picture><source srcset="img/team/saif-ur-rehman.webp" type="image/webp"><img src="img/team/saif-ur-rehman.png" width="600" height="626" alt="Portrait of Saif ur Rehman" loading="lazy"></picture><div><strong>Saif ur Rehman</strong><span>Advocate, District and Sessions Court, Islamabad</span></div></li>
+        <li><picture><source srcset="img/team/ghalib-naseer.webp" type="image/webp"><img src="img/team/ghalib-naseer.png" width="600" height="626" alt="Portrait of Ghalib Naseer" loading="lazy"></picture><div><strong>Ghalib Naseer</strong><span>Associate, FLC &amp; Associates LLP</span></div></li>
       </ul>
       <div class="prose">
+        <p>This resource is provided by FLC &amp; Associates LLP, free of charge, for law students and law graduates preparing for the Law GAT. We understand how much effort this test demands and how much depends on it. We hope these pages make your preparation easier, and we wish every candidate success in the test and in the profession.</p>
         <p>The marked answers on the Constitution, the Penal Code, the Code of Criminal Procedure and the Qanun-e-Shahadat Order were compared with the text of those laws. Where a marked answer was wrong, or the law has since changed, the question was corrected. The other subjects were reviewed by reading. The law is stated as at 30 December 2026.</p>
         <p>If you find a mistake, use the link beneath any question, or write to <a href="mailto:info@flcassociates.com?subject=Law%20GAT%20resources">info@flcassociates.com</a>.</p>
       </div>
