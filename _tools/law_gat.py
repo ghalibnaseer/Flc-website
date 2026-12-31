@@ -54,16 +54,38 @@ def build(out, page):
     css = f'<link rel="stylesheet" href="gat.css?v={version(out / "gat.css")}">\n'
     js = f'<script src="gat.js?v={version(out / "gat.js")}" defer></script>\n'
 
-    front = f"""<section class="page-head gat-top" aria-labelledby="ph">
+    front = f"""<section class="page-head" aria-labelledby="ph">
   <div class="wrap">
     <div>
       <p class="eyebrow">For law graduates and students</p>
       <h1 id="ph">Law GAT Preparation Resources</h1>
       <p class="sub">More than {shown} questions for the Law Graduate Assessment Test, by subject and by past paper, with the authority shown beneath the answers. Free to use, with no sign-in.</p>
     </div>
+  </div>
+</section>
+
+<section class="section first gat-by" id="prepared-by" aria-labelledby="by-h">
+  <div class="wrap">
+    <h2 id="by-h">Prepared by</h2>
+    <div>
+      <ul class="gat-makers">
+        <li><picture><source srcset="img/team/saif-ur-rehman.webp" type="image/webp"><img src="img/team/saif-ur-rehman.png" width="600" height="626" alt="Portrait of Saif Ur Rehman"></picture><div><strong>Mr. Saif Ur Rehman</strong><span>Advocate, District and Sessions Court, Islamabad</span><span>Associate at AMICUS Advocates &amp; <b class="nb">Attorneys-at-Law</b></span></div></li>
+        <li><picture><source srcset="img/team/ghalib-naseer.webp" type="image/webp"><img src="img/team/ghalib-naseer.png" width="600" height="626" alt="Portrait of Ghalib Naseer"></picture><div><strong>Ghalib Naseer</strong><span>Associate, FLC &amp; Associates LLP</span></div></li>
+      </ul>
+      <div class="prose">
+        <p>This resource is provided by FLC &amp; Associates LLP, free of charge, for law students and law graduates preparing for the Law GAT. We understand how much effort this test demands and how much depends on it. We hope these pages make your preparation easier, and we wish every candidate success in the test and in the profession.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gat-start" aria-labelledby="mock-h">
+  <div class="wrap">
     <div class="gat-card">
-      <h2>Sit a mock test</h2>
-      <p>100 questions, drawn afresh each time in the proportions of the syllabus, with a timer.</p>
+      <div>
+        <h2 id="mock-h">Sit a mock test</h2>
+        <p>100 questions, drawn afresh each time in the proportions of the syllabus, with a timer.</p>
+      </div>
       <a class="btn" href="law-gat-quiz.html?set=mock">Start the mock test</a>
     </div>
     <div class="gat-resume" id="gat-resume" hidden><span data-text></span><a class="arrow" href="law-gat-quiz.html?resume=1">Continue</a></div>
@@ -128,14 +150,9 @@ def build(out, page):
 
 <section class="section" id="about" aria-labelledby="a-h">
   <div class="wrap">
-    <h2 id="a-h">Prepared by</h2>
+    <h2 id="a-h">About the questions</h2>
     <div>
-      <ul class="gat-makers">
-        <li><picture><source srcset="img/team/saif-ur-rehman.webp" type="image/webp"><img src="img/team/saif-ur-rehman.png" width="600" height="626" alt="Portrait of Saif Ur Rehman" loading="lazy"></picture><div><strong>Mr. Saif Ur Rehman</strong><span>Advocate, District and Sessions Court, Islamabad</span><span>Associate at AMICUS Advocates &amp; <b class="nb">Attorneys-at-Law</b></span></div></li>
-        <li><picture><source srcset="img/team/ghalib-naseer.webp" type="image/webp"><img src="img/team/ghalib-naseer.png" width="600" height="626" alt="Portrait of Ghalib Naseer" loading="lazy"></picture><div><strong>Ghalib Naseer</strong><span>Associate, FLC &amp; Associates LLP</span></div></li>
-      </ul>
       <div class="prose">
-        <p>This resource is provided by FLC &amp; Associates LLP, free of charge, for law students and law graduates preparing for the Law GAT. We understand how much effort this test demands and how much depends on it. We hope these pages make your preparation easier, and we wish every candidate success in the test and in the profession.</p>
         <p>The marked answers on the Constitution, the Penal Code, the Code of Criminal Procedure and the Qanun-e-Shahadat Order were compared with the text of those laws. Where a marked answer was wrong, or the law has since changed, the question was corrected. The other subjects were reviewed by reading. The law is stated as at 30 December 2026.</p>
         <p>If you find a mistake, use the link beneath any question, or write to <a href="mailto:info@flcassociates.com?subject=Law%20GAT%20resources">info@flcassociates.com</a>.</p>
       </div>
