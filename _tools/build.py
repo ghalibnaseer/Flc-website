@@ -427,7 +427,7 @@ associates = "\n".join([
     person("Senior Associate, Civil Litigation", "Shoaib Ashraf", "Advocate High Court",
            "More than ten years of legal experience.", photo="img/team/shoaib-ashraf"),
     # Added on the partner's instructions, 25 Dec 2026. Remove or update the candidature line after the election.
-    person("Advocate High Court", "Chaudhary Zafrullah Warraich", "",
+    person("Senior Associate", "Chaudhary Zafrullah Warraich", "Advocate High Court",
            "Candidate for General Secretary, High Court Bar Association Multan, 2027\u20132028.",
            photo="img/team/chaudhary-zafrullah-warraich"),
     person("Senior Associate, Tax and Corporate Compliance", "Naveed Sikander Bhatti", "Advocate High Court",
